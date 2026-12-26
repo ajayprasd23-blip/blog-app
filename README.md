@@ -1,16 +1,109 @@
-# React + Vite
+# BlogSpace – React Blog Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive and interactive Blog Application built using React.js, Redux Toolkit, Context API, and React Router.
 
-Currently, two official plugins are available:
+## Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+BlogSpace is a React-based blog application that allows users to create, view, edit, delete, search, and filter blog posts.
 
-## React Compiler
+This project was developed as a React.js final project to practice React concepts and state management.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Create new blog posts
+- View complete blog details
+- Edit existing blog posts
+- Delete blog posts with confirmation
+- Search blogs by title
+- Filter blogs by category
+- Form validation
+- Success notifications
+- Empty state and 404 page
+- Persistent blog data using LocalStorage
+- Responsive user interface
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Redux Toolkit
+- Context API
+- React Router DOM
+- Vite
+- Git and GitHub
+
+## Project Structure
+
+```text
+blog-app/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── BlogCard.jsx
+│   │   ├── BlogForm.jsx
+│   │   ├── CategoryFilter.jsx
+│   │   ├── Navbar.jsx
+│   │   └── SearchBar.jsx
+│   ├── context/
+│   │   └── NotificationContext.jsx
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── CreateBlog.jsx
+│   │   ├── BlogDetails.jsx
+│   │   ├── EditBlog.jsx
+│   │   └── NotFound.jsx
+│   ├── redux/
+│   │   ├── blogsSlice.js
+│   │   └── store.js
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── package.json
+└── README.md
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ajayprasd23-blip/blog-app.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd blog-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in the terminal.
+
+## State Management
+
+- Redux Toolkit is used to manage blog posts.
+- Context API is used to manage notification state.
+- LocalStorage is used to persist blog data in the browser.
+
+## Author
+
+**Ajay Prasad S.**
+
+GitHub: [ajayprasd23-blip](https://github.com/ajayprasd23-blip)
+
+## License
+
+This project is created for educational purposes.
